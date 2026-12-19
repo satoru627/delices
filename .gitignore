@@ -1,0 +1,4 @@
+.tools/
+*.zip
+node_modules/
+.env*
